@@ -1,16 +1,33 @@
 ---
 source_url: https://arxiv.org/html/2604.27419v1
-author: Qiyao Wang, Haoran Hu, Longze Chen, Hongbo Wang, Hamid Alinejad-Rokny, Yuan Lin, Min Yang
+author: Qiyao Wang et al.
 date: 03-05-2026
+source_version: arXiv v1
+source_type: research_paper
+verified_against_source: true
+verified_date: 2026-12-08
+verification_scope: Reviewed original source and corrected core claims; examples and interpretive cautions are supplementary learning material.
+difficulty: Advanced
 ---
 
-# InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?
+# InteractWeb-Bench: Interactive Website Generation
 
-This paper introduces InteractWeb-Bench, a novel benchmark designed to evaluate multimodal large language model (MLLM) agents on interactive website generation tasks involving ambiguous, low-quality instructions from non-expert users. The benchmark simulates diverse user behaviors through persona-driven instruction perturbations and provides an interactive environment allowing agents to clarify, implement, verify, and submit steps dynamically. Extensive experiments reveal that current models still largely fall into blind execution, struggling with proactive intent recognition and effective user interaction. The study highlights key insights for improving agent adaptability and aligning generated websites with user intent under realistic, noisy instruction conditions.
+## TL;DR
 
-Key points and takeaways:
-- Existing benchmarks focus on idealized, well-structured instructions, which contrast with the ambiguous, fragmented inputs of real-world low-code users.
-- Blind execution describes the failure mode where agents passively execute flawed instructions without clarifying ambiguities, leading to frequent errors and hallucinations.
-- InteractWeb-Bench introduces four user personas simulating different types of ambiguous and contradictory requirements to stress test agents.
-- The benchmark provides a unified multi-path action space (Clarify, Implement, Verify, Submit) to enable dynamic intent refinement and visual verification.
-- Experiments show agents struggle with proactive clarification, over-generate code when underspecified, and fail to leverage GUI-based feedback effectively, exposing limitations in current MLLMs.
+This benchmark tests whether multimodal agents clarify incomplete website requirements rather than blindly executing them.
+
+## Core ideas
+
+The benchmark uses simulated user personas and a choice of clarification, implementation, verification and submission actions. Constraint-slot-based evaluation measures task completion. The authors report insufficient proactive clarification, excessive code generation under missing requirements, and weak use of visual verification feedback.
+
+## Practical learning and cautions
+
+Interpretation: good interactive coding requires asking targeted questions when necessary and checking the output against requirements. Simulated users and benchmark scoring do not establish performance with all real users.
+
+## Related note
+
+[Related reading](harness-handbook-evolving-agent-harnesses.md)
+
+## Source
+
+https://arxiv.org/html/2604.27419v1
