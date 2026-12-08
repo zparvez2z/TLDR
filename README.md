@@ -18,6 +18,8 @@ For a guided Machine Learning path, start with [Machine Learning Learning Path](
 
 For a guided System Design path, start with [System Design Learning Path](knowledge/System-Design/README.md).
 
+For a guided Software Engineering path, start with [Software Engineering Learning Path](knowledge/Software-Engineering/README.md).
+
 For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS.md](OPERATIONS.md).
 
 <!-- TLDR-AUTO-START -->
@@ -27,7 +29,7 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 | IT-Security | 1 | [Seven security considerations when implementing cloud-based laboratory analytics](knowledge/IT-Security/seven-security-considerations-cloud-laboratory-analytics.md) | [IT-Security](#browse-by-category) |
 | Information-Science | 5 | [1 Resource2Skill distills multimodal resources into a hierarchical Skill Wiki across seven creative software domains.](knowledge/Information-Science/resource2skill-skill-wiki-creative-software.md) | [Information-Science](#browse-by-category) |
 | Machine-Learning | 43 | [Unsupervised Dimensionality Reduction](knowledge/Machine-Learning/unsupervised-dimensionality-reduction-scikit-learn.md) | [Machine-Learning](#browse-by-category) |
-| Software-Engineering | 11 | [Harness Handbook: Behavior-Guided Agent Harness Maintenance](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) | [Software-Engineering](#browse-by-category) |
+| Software-Engineering | 10 | [Harness Handbook: Behavior-Guided Agent Harness Maintenance](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) | [Software-Engineering](#browse-by-category) |
 | System-Design | 22 | [Caching: Browser and CDN Caches](knowledge/System-Design/caching-browser-cdn-cloudflare.md) | [System-Design](#browse-by-category) |
 
 ## Recent additions
@@ -109,11 +111,10 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 </details>
 
 <details>
-<summary>Software-Engineering (11)</summary>
+<summary>Software-Engineering (10)</summary>
 
 - [Harness Handbook: Behavior-Guided Agent Harness Maintenance](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) — 21-07-2026
 - [InteractWeb-Bench: Interactive Website Generation](knowledge/Software-Engineering/interactweb-bench-escaping-blind-execution-website-generation.md) — 03-05-2026
-- [UALA: Duplicate Note (See Machine Learning)](knowledge/Software-Engineering/uala-agent-simple-http-agent-web-scraping.md) — 02-05-2026
 - [The Python Tutorial: Learning Roadmap](knowledge/Software-Engineering/the-python-tutorial.md) — 02-05-2026
 - [About Python](knowledge/Software-Engineering/about-python-programming-language.md) — 02-05-2026
 - [When to Refactor](knowledge/Software-Engineering/when-to-refactor.md) — 04-08-2025
