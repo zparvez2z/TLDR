@@ -27,7 +27,7 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 | IT-Security | 1 | [Seven security considerations when implementing cloud-based laboratory analytics](knowledge/IT-Security/seven-security-considerations-cloud-laboratory-analytics.md) | [IT-Security](#browse-by-category) |
 | Information-Science | 5 | [1 Resource2Skill distills multimodal resources into a hierarchical Skill Wiki across seven creative software domains.](knowledge/Information-Science/resource2skill-skill-wiki-creative-software.md) | [Information-Science](#browse-by-category) |
 | Machine-Learning | 43 | [Unsupervised Dimensionality Reduction](knowledge/Machine-Learning/unsupervised-dimensionality-reduction-scikit-learn.md) | [Machine-Learning](#browse-by-category) |
-| Software-Engineering | 11 | [Harness Handbook: Making Evolving Agent Harnesses Readable, Navigable, and Editable](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) | [Software-Engineering](#browse-by-category) |
+| Software-Engineering | 11 | [Harness Handbook: Behavior-Guided Agent Harness Maintenance](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) | [Software-Engineering](#browse-by-category) |
 | System-Design | 22 | [Caching: Browser and CDN Caches](knowledge/System-Design/caching-browser-cdn-cloudflare.md) | [System-Design](#browse-by-category) |
 
 ## Recent additions
@@ -111,17 +111,17 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 <details>
 <summary>Software-Engineering (11)</summary>
 
-- [Harness Handbook: Making Evolving Agent Harnesses Readable, Navigable, and Editable](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) — 21-07-2026
-- [InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?](knowledge/Software-Engineering/interactweb-bench-escaping-blind-execution-website-generation.md) — 03-05-2026
-- [UALA Agent: A Simple HTTP Agent for Web Scraping](knowledge/Software-Engineering/uala-agent-simple-http-agent-web-scraping.md) — 02-05-2026
-- [The Python Tutorial](knowledge/Software-Engineering/the-python-tutorial.md) — 02-05-2026
-- [About Python Programming Language](knowledge/Software-Engineering/about-python-programming-language.md) — 02-05-2026
+- [Harness Handbook: Behavior-Guided Agent Harness Maintenance](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) — 21-07-2026
+- [InteractWeb-Bench: Interactive Website Generation](knowledge/Software-Engineering/interactweb-bench-escaping-blind-execution-website-generation.md) — 03-05-2026
+- [UALA: Duplicate Note (See Machine Learning)](knowledge/Software-Engineering/uala-agent-simple-http-agent-web-scraping.md) — 02-05-2026
+- [The Python Tutorial: Learning Roadmap](knowledge/Software-Engineering/the-python-tutorial.md) — 02-05-2026
+- [About Python](knowledge/Software-Engineering/about-python-programming-language.md) — 02-05-2026
 - [When to Refactor](knowledge/Software-Engineering/when-to-refactor.md) — 04-08-2025
 - [Technical Debt](knowledge/Software-Engineering/technical-debt.md) — 04-08-2025
 - [How to Refactor](knowledge/Software-Engineering/how-to-refactor.md) — 04-08-2025
-- [Software Testing Life Cycle (STLC): Best Practices for Optimizing Testing](knowledge/Software-Engineering/software-testing-life-cycle-stlc.md) — 15-05-2025
-- [Software Testing Process: A Guide to Methods and Stages](knowledge/Software-Engineering/software-testing-process-methods-and-stages.md) — 13-12-2024
-- [Levels of Testing: A Complete Approach to Quality Assurance](knowledge/Software-Engineering/levels-of-testing-quality-assurance.md) — 13-06-2023
+- [Software Testing Life Cycle (STLC)](knowledge/Software-Engineering/software-testing-life-cycle-stlc.md) — 15-05-2025
+- [Software Testing Process: Methods and Stages](knowledge/Software-Engineering/software-testing-process-methods-and-stages.md) — 13-12-2024
+- [Four Levels of Software Testing](knowledge/Software-Engineering/levels-of-testing-quality-assurance.md) — 13-06-2023
 
 </details>
 
@@ -154,4 +154,3 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 </details>
 
 <!-- TLDR-AUTO-END -->
-
