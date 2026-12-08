@@ -28,7 +28,7 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 ## Category dashboard
 | Category | Count | Latest | Browse |
 | --- | ---: | --- | --- |
-| IT-Security | 1 | [Seven security considerations when implementing cloud-based laboratory analytics](knowledge/IT-Security/seven-security-considerations-cloud-laboratory-analytics.md) | [IT-Security](#browse-by-category) |
+| IT-Security | 1 | [Seven Security Considerations for Cloud-Based Laboratory Analytics](knowledge/IT-Security/seven-security-considerations-cloud-laboratory-analytics.md) | [IT-Security](#browse-by-category) |
 | Information-Science | 5 | [Resource2Skill: Distilling Executable Skills from Human-Created Resources for Software Agents](knowledge/Information-Science/resource2skill-skill-wiki-creative-software.md) | [Information-Science](#browse-by-category) |
 | Machine-Learning | 43 | [Unsupervised Dimensionality Reduction](knowledge/Machine-Learning/unsupervised-dimensionality-reduction-scikit-learn.md) | [Machine-Learning](#browse-by-category) |
 | Software-Engineering | 10 | [Harness Handbook: Behavior-Guided Agent Harness Maintenance](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) | [Software-Engineering](#browse-by-category) |
@@ -48,7 +48,7 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 <details>
 <summary>IT-Security (1)</summary>
 
-- [Seven security considerations when implementing cloud-based laboratory analytics](knowledge/IT-Security/seven-security-considerations-cloud-laboratory-analytics.md) — 29-10-2025
+- [Seven Security Considerations for Cloud-Based Laboratory Analytics](knowledge/IT-Security/seven-security-considerations-cloud-laboratory-analytics.md) — 29-10-2025
 
 </details>
 
