@@ -1,16 +1,32 @@
 ---
 source_url: https://refactoring.guru/refactoring/technical-debt
-author: Unknown
+author: Refactoring.Guru
 date: 04-08-2025
+source_type: learning_resource
+verified_against_source: true
+verified_date: 2026-12-08
+verification_scope: Reviewed original source and corrected core claims; examples and interpretive cautions are supplementary learning material.
+difficulty: Beginner
 ---
 
 # Technical Debt
 
-Technical debt is a metaphor for the consequences of prioritizing speed over writing clean code. [1] While this approach can accelerate development in the short term, it introduces complexities that will slow down future progress until the 'debt' is addressed, much like a financial loan accrues interest over time. [1] This debt accumulates for various reasons and can eventually make further development difficult or even impossible. [1]
+## TL;DR
 
-*   **Business Pressure:** Rushing features to market can lead to unfinished code and workarounds. [1]
-*   **Lack of Understanding:** Management may not grasp the long-term slowdown caused by technical debt, making it hard to allocate time for refactoring. [1]
-*   **Poor Modularity:** Tightly coupled components mean changes in one area unexpectedly impact others, complicating development. [1]
-*   **Absence of Tests:** A lack of immediate feedback from tests encourages risky workarounds and can lead to catastrophic failures in production. [1]
-*   **Inadequate Documentation:** This slows the onboarding of new developers and creates risk if key personnel leave. [1]
-*   **Delayed Refactoring:** As project requirements evolve, parts of the code become obsolete; the longer refactoring is postponed, the more dependent code will need to be reworked. [1]
+Technical debt describes future development costs arising from shortcuts or deteriorating code quality.
+
+## Core ideas
+
+The source attributes the metaphor to Ward Cunningham. Pressure to deliver, tightly coupled modules, missing tests, insufficient documentation and postponed refactoring can increase maintenance effort. The interest is the recurring extra work required to make changes.
+
+## Practical learning and cautions
+
+Example: duplicated validation logic speeds up an initial release but makes every later rule change harder. Track the cost and prioritize repayment where it matters; not every imperfect line warrants immediate rewriting.
+
+## Related note
+
+[Related reading](when-to-refactor.md)
+
+## Source
+
+https://refactoring.guru/refactoring/technical-debt
