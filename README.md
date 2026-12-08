@@ -20,6 +20,8 @@ For a guided System Design path, start with [System Design Learning Path](knowle
 
 For a guided Software Engineering path, start with [Software Engineering Learning Path](knowledge/Software-Engineering/README.md).
 
+For a guided Information Science path, start with [Information Science Learning Path](knowledge/Information-Science/README.md).
+
 For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS.md](OPERATIONS.md).
 
 <!-- TLDR-AUTO-START -->
@@ -27,7 +29,7 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 | Category | Count | Latest | Browse |
 | --- | ---: | --- | --- |
 | IT-Security | 1 | [Seven security considerations when implementing cloud-based laboratory analytics](knowledge/IT-Security/seven-security-considerations-cloud-laboratory-analytics.md) | [IT-Security](#browse-by-category) |
-| Information-Science | 5 | [1 Resource2Skill distills multimodal resources into a hierarchical Skill Wiki across seven creative software domains.](knowledge/Information-Science/resource2skill-skill-wiki-creative-software.md) | [Information-Science](#browse-by-category) |
+| Information-Science | 5 | [Resource2Skill: Distilling Executable Skills from Human-Created Resources for Software Agents](knowledge/Information-Science/resource2skill-skill-wiki-creative-software.md) | [Information-Science](#browse-by-category) |
 | Machine-Learning | 43 | [Unsupervised Dimensionality Reduction](knowledge/Machine-Learning/unsupervised-dimensionality-reduction-scikit-learn.md) | [Machine-Learning](#browse-by-category) |
 | Software-Engineering | 10 | [Harness Handbook: Behavior-Guided Agent Harness Maintenance](knowledge/Software-Engineering/harness-handbook-evolving-agent-harnesses.md) | [Software-Engineering](#browse-by-category) |
 | System-Design | 22 | [Caching: Browser and CDN Caches](knowledge/System-Design/caching-browser-cdn-cloudflare.md) | [System-Design](#browse-by-category) |
@@ -53,10 +55,10 @@ For setup, automation, maintenance, and troubleshooting details, see [OPERATIONS
 <details>
 <summary>Information-Science (5)</summary>
 
-- [1 Resource2Skill distills multimodal resources into a hierarchical Skill Wiki across seven creative software domains.](knowledge/Information-Science/resource2skill-skill-wiki-creative-software.md) — 21-07-2026
-- [What is RDF?](knowledge/Information-Science/what-is-rdf.md) — 24-05-2024
-- [Ontology (information science)](knowledge/Information-Science/ontology-in-information-science.md) — 24-05-2024
-- [What Is an Ontology and Why Is It Important in Data Science?](knowledge/Information-Science/what-is-an-ontology.md) — 08-05-2023
+- [Resource2Skill: Distilling Executable Skills from Human-Created Resources for Software Agents](knowledge/Information-Science/resource2skill-skill-wiki-creative-software.md) — 21-07-2026
+- [What Is RDF? Knowledge Graph Foundations](knowledge/Information-Science/what-is-rdf.md) — 24-05-2024
+- [Ontologies in Information Science: Components and Types](knowledge/Information-Science/ontology-in-information-science.md) — 24-05-2024
+- [Data Ontology: An Introduction](knowledge/Information-Science/what-is-an-ontology.md) — 08-05-2023
 - [RDF 1.1 Concepts and Abstract Syntax](knowledge/Information-Science/rdf-1-1-concepts-and-abstract-syntax.md) — 25-02-2014
 
 </details>
