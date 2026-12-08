@@ -1,14 +1,32 @@
 ---
 source_url: https://refactoring.guru/refactoring/when
-author: Unknown
+author: Refactoring.Guru
 date: 04-08-2025
+source_type: learning_resource
+verified_against_source: true
+verified_date: 2026-12-08
+verification_scope: Reviewed original source and corrected core claims; examples and interpretive cautions are supplementary learning material.
+difficulty: Beginner
 ---
 
 # When to Refactor
 
-Refactoring should be considered based on the 'Rule of Three': the third time a task is repeated, it's time to refactor. It is beneficial to refactor before adding a new feature, as it helps in understanding existing code and simplifies the addition of the new functionality. When fixing a bug, refactoring can help uncover errors by cleaning up the parts of the code where bugs are most likely to hide. Finally, a code review is presented as a crucial opportunity to clean up code before it is finalized.
+## TL;DR
 
-*   **Rule of Three**: When you do something for the third time, it's a signal to start refactoring. [1]
-*   **When Adding a Feature**: Refactoring before adding new features can make the process easier and helps in understanding unfamiliar code. [1]
-*   **When Fixing a Bug**: Cleaning your code can make bugs easier to find, as they often exist in the most complex and untidy sections. [1]
-*   **During a Code Review**: A code review can be the last chance to refactor and improve the code before it becomes public. [1]
+Refactor when improving structure makes upcoming work easier, especially when duplication becomes recurring.
+
+## Core ideas
+
+The source suggests the rule of three, preparation for new features, bug investigation and code review as opportunities. The rule of three is a heuristic rather than a mandatory threshold.
+
+## Practical learning and cautions
+
+Example: after a third similar validation routine appears, identify shared behavior and extract a helper if the abstraction is genuinely useful. Keep behavior changes separate and avoid unrelated cleanup.
+
+## Related note
+
+[Related reading](how-to-refactor.md)
+
+## Source
+
+https://refactoring.guru/refactoring/when
