@@ -1,14 +1,32 @@
 ---
 source_url: https://refactoring.guru/refactoring/how-to
-author: Unknown
+author: Refactoring.Guru
 date: 04-08-2025
+source_type: learning_resource
+verified_against_source: true
+verified_date: 2026-12-08
+verification_scope: Reviewed original source and corrected core claims; examples and interpretive cautions are supplementary learning material.
+difficulty: Beginner
 ---
 
 # How to Refactor
 
-Refactoring should be done as a series of small, incremental changes, each making the existing code slightly better while leaving the program in a working state. It is crucial not to introduce new functionality during the refactoring process and to ensure that all existing tests pass upon completion. If tests fail, it's either due to an error in refactoring or because the tests themselves were too low-level and need to be refactored.
+## TL;DR
 
-- **Incremental Changes:** Refactor in small steps to maintain a working program at all times.
-- **No New Features:** Do not mix refactoring with the development of new functionality; keep these processes separate.
-- **Passing Tests:** All existing tests must pass after refactoring is complete.
-- **Code Improvement:** The primary goal is to make the code cleaner and more efficient.
+Improve internal code structure through small changes while preserving observable behavior.
+
+## Core ideas
+
+The source recommends incremental edits, separating new functionality from refactoring and ensuring existing tests pass. A failure may indicate a regression or tests coupled too tightly to implementation details. Cleaner structure is the goal; faster execution is not guaranteed.
+
+## Practical learning and cautions
+
+Example: extract a repeated calculation into a function, run tests, and commit the isolated change. Establish behavior tests before risky edits; never weaken a test merely to hide a regression.
+
+## Related note
+
+[Related reading](technical-debt.md)
+
+## Source
+
+https://refactoring.guru/refactoring/how-to
